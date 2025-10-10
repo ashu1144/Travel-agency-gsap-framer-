@@ -23,8 +23,8 @@ const Navbar = () => {
 
         {/* Desktop Auth Buttons - Hidden on mobile */}
         <div className='hidden md:flex text-sm font-light gap-4 lg:gap-10'>
-          <button className='font-semibold hover:text-purple-600 transition-colors'>Login</button>
-          <button className='font-semibold bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors'>Sign Up</button>
+          <button className='font-semibold hover:text-purple-600 hover:scale-105 transition-all duration-300 transform'>Login</button>
+          <button className='font-semibold bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 hover:scale-105 hover:shadow-lg transition-all duration-300 transform'>Sign Up</button>
         </div>
 
         {/* Mobile Menu Button */}
@@ -69,13 +69,13 @@ const Navbar = () => {
             
             <div className='flex flex-col gap-3 pt-4'>
               <button 
-                className='py-2 px-4 text-purple-600 border border-purple-600 rounded-lg hover:bg-purple-50 font-semibold transition-colors'
+                className='py-2 px-4 text-purple-600 border border-purple-600 rounded-lg hover:bg-purple-50 hover:scale-105 hover:shadow-md font-semibold transition-all duration-300 transform'
                 onClick={() => setIsMenuOpen(false)}
               >
                 Login
               </button>
               <button 
-                className='py-2 px-4 bg-purple-600 text-white rounded-lg hover:bg-purple-700 font-semibold transition-colors'
+                className='py-2 px-4 bg-purple-600 text-white rounded-lg hover:bg-purple-700 hover:scale-105 hover:shadow-lg font-semibold transition-all duration-300 transform'
                 onClick={() => setIsMenuOpen(false)}
               >
                 Sign Up

@@ -79,7 +79,7 @@ const Hero2 = () => {
                 />
                 <div className="absolute inset-0 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
                   <h1 className="text-white text-xl font-bold">Place {i + 1}</h1>
-                  <button className="mt-2 bg-purple-400 px-4 py-1 rounded-lg">Read More</button>
+                  <button className="mt-2 bg-purple-400 px-4 py-1 rounded-lg hover:bg-purple-500 hover:scale-110 hover:shadow-lg transition-all duration-300 transform">Read More</button>
                 </div>
               </div>
             ))}

@@ -15,6 +15,7 @@ import "slick-carousel/slick/slick-theme.css";
 import Location from './Component/locations/Location'
 import Service from './Component/service/Service'
 import Promo from './Component/Promo/Promo'
+import Footer from './Component/footer/Footer'
 
 function App() {
 
@@ -71,10 +72,11 @@ function App() {
       <Hero></Hero>
       <img src={leftsideblur} alt="" className='absolute right-0 top-0 z-[99]' />
       <TrustedBy></TrustedBy>
+      <Promo></Promo>
       <Hero2></Hero2>
       <Service></Service>
       <Location></Location>
-      <Promo></Promo>
+      <Footer></Footer>
     
       
       

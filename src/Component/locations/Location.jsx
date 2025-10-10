@@ -100,7 +100,7 @@ const Location = () => {
 
         {/* View More Button */}
         <div className="text-center mt-12 sm:mt-16">
-          <button className="inline-flex items-center gap-2 text-gray-700 hover:text-purple-600 font-medium py-2 px-4 rounded-lg hover:bg-purple-50 transition-all duration-300 group">
+          <button className="inline-flex items-center gap-2 text-gray-700 hover:text-purple-600 font-medium py-2 px-4 rounded-lg hover:bg-purple-50 hover:scale-105 hover:shadow-lg transition-all duration-300 group transform">
             View All Destinations 
             <AiOutlineRight className="group-hover:translate-x-1 transition-transform duration-300" />
           </button>

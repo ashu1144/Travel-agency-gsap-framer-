@@ -24,8 +24,8 @@ const Hero = () => {
             </div>
             <p className='font-light ml-2 max-sm:ml-0 mt-5 max-sm:mt-4 text-gray-600 text-sm sm:text-base'>stay updated with tavel trips, recomendations and latest promps</p>
             <div className='w-full flex flex-col sm:flex-row gap-3 sm:gap-5 ml-2 max-sm:ml-0 mt-5 max-sm:mt-4'>
-                <button className='p-2 w-full sm:w-30 h-10 bg-purple-800 text-white rounded-2xl text-sm sm:text-base'>Get started</button>
-                <button className='w-full sm:w-30 h-10 border-2 border-purple-800 rounded-2xl text-sm sm:text-base'>Watch Demo</button>
+                <button className='p-2 w-full sm:w-30 h-10 bg-purple-800 text-white rounded-2xl text-sm sm:text-base hover:bg-purple-900 hover:scale-105 hover:shadow-lg transition-all duration-300 transform'>Get started</button>
+                <button className='w-full sm:w-30 h-10 border-2 border-purple-800 rounded-2xl text-sm sm:text-base hover:bg-purple-800 hover:text-white hover:scale-105 hover:shadow-lg transition-all duration-300 transform'>Watch Demo</button>
             </div>
         </div>
 
